@@ -19,7 +19,6 @@
             }
             base.Dispose(disposing);
         }
-
         #region Windows Form Designer generated code
 
         /// <summary>
@@ -36,26 +35,26 @@
             // txtMesaj
             // 
             txtMesaj.Font = new Font("Times New Roman", 9F, FontStyle.Regular, GraphicsUnit.Point, 162);
-            txtMesaj.Location = new Point(287, 376);
+            txtMesaj.Location = new Point(12, 376);
             txtMesaj.Multiline = true;
             txtMesaj.Name = "txtMesaj";
-            txtMesaj.Size = new Size(383, 23);
+            txtMesaj.Size = new Size(658, 62);
             txtMesaj.TabIndex = 0;
             // 
             // rtbSohbet
             // 
-            rtbSohbet.Location = new Point(201, 12);
+            rtbSohbet.Location = new Point(12, 12);
             rtbSohbet.Name = "rtbSohbet";
             rtbSohbet.ReadOnly = true;
-            rtbSohbet.Size = new Size(561, 146);
+            rtbSohbet.Size = new Size(750, 342);
             rtbSohbet.TabIndex = 1;
             rtbSohbet.Text = "";
             // 
             // btnGonder
             // 
-            btnGonder.Location = new Point(687, 375);
+            btnGonder.Location = new Point(687, 388);
             btnGonder.Name = "btnGonder";
-            btnGonder.Size = new Size(75, 23);
+            btnGonder.Size = new Size(75, 36);
             btnGonder.TabIndex = 2;
             btnGonder.Text = "Gönder";
             btnGonder.UseVisualStyleBackColor = true;
@@ -63,13 +62,16 @@
             // 
             // Form1
             // 
+            AcceptButton = btnGonder;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FloralWhite;
             ClientSize = new Size(800, 450);
             Controls.Add(btnGonder);
             Controls.Add(rtbSohbet);
             Controls.Add(txtMesaj);
             Font = new Font("Times New Roman", 9F, FontStyle.Regular, GraphicsUnit.Point, 162);
+            ForeColor = SystemColors.ActiveCaptionText;
             Name = "Form1";
             Text = "Chatbot";
             ResumeLayout(false);
