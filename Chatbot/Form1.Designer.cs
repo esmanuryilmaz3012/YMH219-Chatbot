@@ -28,12 +28,58 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            txtMesaj = new TextBox();
+            rtbSohbet = new RichTextBox();
+            btnGonder = new Button();
+            SuspendLayout();
+            // 
+            // txtMesaj
+            // 
+            txtMesaj.Font = new Font("Times New Roman", 9F, FontStyle.Regular, GraphicsUnit.Point, 162);
+            txtMesaj.Location = new Point(287, 376);
+            txtMesaj.Multiline = true;
+            txtMesaj.Name = "txtMesaj";
+            txtMesaj.Size = new Size(383, 23);
+            txtMesaj.TabIndex = 0;
+            // 
+            // rtbSohbet
+            // 
+            rtbSohbet.Location = new Point(201, 12);
+            rtbSohbet.Name = "rtbSohbet";
+            rtbSohbet.ReadOnly = true;
+            rtbSohbet.Size = new Size(561, 146);
+            rtbSohbet.TabIndex = 1;
+            rtbSohbet.Text = "";
+            // 
+            // btnGonder
+            // 
+            btnGonder.Location = new Point(687, 375);
+            btnGonder.Name = "btnGonder";
+            btnGonder.Size = new Size(75, 23);
+            btnGonder.TabIndex = 2;
+            btnGonder.Text = "Gönder";
+            btnGonder.UseVisualStyleBackColor = true;
+            btnGonder.Click += btnGonder_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Text = "Form1";
+            Controls.Add(btnGonder);
+            Controls.Add(rtbSohbet);
+            Controls.Add(txtMesaj);
+            Font = new Font("Times New Roman", 9F, FontStyle.Regular, GraphicsUnit.Point, 162);
+            Name = "Form1";
+            Text = "Chatbot";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private TextBox txtMesaj;
+        private RichTextBox rtbSohbet;
+        private Button btnGonder;
     }
 }

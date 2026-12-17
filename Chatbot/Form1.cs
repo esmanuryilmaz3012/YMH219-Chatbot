@@ -6,5 +6,10 @@ namespace Chatbot
         {
             InitializeComponent();
         }
+
+        private void btnGonder_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
